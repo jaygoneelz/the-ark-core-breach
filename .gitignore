@@ -1,0 +1,37 @@
+/[Ll]ibrary/
+/[Ll]ibrary_OLD/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+*.apk
+*.aab
+*.unitypackage
+crashlytics-build.properties
+
+# Asset Store packs (not redistributable, import them from the Asset Store)
+/Assets/Sci Fi Modular Pack/
+/Assets/Sci Fi Modular Pack.meta
+/Assets/Sci-Fi Styled Modular Pack/
+/Assets/Sci-Fi Styled Modular Pack.meta

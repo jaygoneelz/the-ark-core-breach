@@ -1,0 +1,5 @@
+* text=auto
+*.exr binary
+*.png binary
+*.mp3 binary
+*.ttf binary
