@@ -45,3 +45,7 @@ All gameplay code is in `Assets/Scripts`:
 
 - Sound effects from Pixabay: [Energy Hum](https://pixabay.com/sound-effects/energy-hum-29083/), [Alarm Siren](https://pixabay.com/sound-effects/alarm-siren-sound-effect-type-01-294194/)
 - Environment art from the Asset Store packs listed above
+
+## Licence
+
+[PolyForm Noncommercial 1.0.0](LICENSE). You're free to use, study and change this code for any noncommercial purpose. Commercial use needs my written permission. The third-party art packs aren't included and stay under their own licences.
