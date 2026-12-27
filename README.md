@@ -6,6 +6,8 @@ The station reacts to your progress. While the reactor is unstable, the alarm lo
 
 Built for INM375 (Game Design) at City St George's, University of London.
 
+![The reactor chamber in its red alarm state, with the reactor core and empty power sockets](docs/reactor-chamber-alarm.jpg)
+
 ## Controls
 
 | Input | Action |
@@ -30,7 +32,7 @@ The level art uses two third-party packs. Their licence doesn't allow redistribu
 - [Sci-Fi Styled Modular Pack](https://assetstore.unity.com/packages/3d/environments/sci-fi/sci-fi-styled-modular-pack-82913)
 - [Modular Sci-Fi Corridor](https://assetstore.unity.com/packages/3d/environments/sci-fi/modular-sci-fi-corridor-142811)
 
-The scripts, scene, materials, lighting and settings are all here. Without the packs, the scene opens with missing meshes.
+The scripts, scene, materials, lighting and settings are all here. Without the packs, the scene opens with missing meshes: you'll only see the reactor sockets in an empty space. The screenshot above shows the level as built, and there's more on [my portfolio](https://jaygoneelz.github.io/?track=games#games).
 
 ## Scripts
 
