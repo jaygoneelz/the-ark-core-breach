@@ -32,7 +32,7 @@ The level art uses two third-party packs. Their licence doesn't allow redistribu
 - [Sci-Fi Styled Modular Pack](https://assetstore.unity.com/packages/3d/environments/sci-fi/sci-fi-styled-modular-pack-82913)
 - [Modular Sci-Fi Corridor](https://assetstore.unity.com/packages/3d/environments/sci-fi/modular-sci-fi-corridor-142811)
 
-The scripts, scene, materials, lighting and settings are all here. Without the packs, the scene opens with missing meshes: you'll only see the reactor sockets in an empty space. The screenshot above shows the level as built, and there's more on [my portfolio](https://jaygoneelz.github.io/?track=games#games).
+The scripts, scene, materials, lighting and settings are all here. Without the packs, the scene opens with missing meshes: you'll only see the reactor sockets in an empty space. The screenshot above shows the level as built, and there's more on [my portfolio](https://jayneel.dev/?track=games#games).
 
 ## Scripts
 
